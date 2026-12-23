@@ -24,7 +24,7 @@ Local security research, disclosure, and audit triage workstation on `127.0.0.1:
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-bounty.git
+git clone https://github.com/NullAITech/zoth-bounty.git
 cd zoth-bounty
 
 # Regenerate Markdown advisory dossiers from data/*.json
@@ -34,7 +34,7 @@ node sync_docs.js
 HOST=127.0.0.1 PORT=9494 node server.js
 ```
 
-Open [http://127.0.0.1:9494](http://127.0.0.1:9494) for the workstation, or [https://zoth.nullai.tech/tools/zoth-bounty](https://zoth.nullai.tech/tools/zoth-bounty) for the hosted dossier.
+Open [http://127.0.0.1:9494](http://127.0.0.1:9494) for the workstation, or [https://zoth.tech/tools/zoth-bounty](https://zoth.tech/tools/zoth-bounty) for the hosted dossier.
 
 ## Overview
 
@@ -43,7 +43,7 @@ Open [http://127.0.0.1:9494](http://127.0.0.1:9494) for the workstation, or [htt
 | **Tool ID** | `zoth-bounty` |
 | **Category** | `Security & Enclave` |
 | **Loopback Workstation** | `http://127.0.0.1:9494` (`node server.js`) |
-| **Zoth Studio v2 Dossier** | [`https://zoth.nullai.tech/tools/zoth-bounty`](https://zoth.nullai.tech/tools/zoth-bounty) (`http://127.0.0.1:3000/tools/zoth-bounty`) |
+| **Zoth Studio v2 Dossier** | [`https://zoth.tech/tools/zoth-bounty`](https://zoth.tech/tools/zoth-bounty) (`http://127.0.0.1:3000/tools/zoth-bounty`) |
 | **ZothOS v3.4.0 CLI** | `zoth-bounty` (`bin/zoth-bounty`) |
 | **Disclosure Policy** | Zero False Positives — Only 100% source-verified, reproducible findings with defensive patches move to Pending/Disclosed. |
 | **Thermal Policy** | Cool-Running Static Audit Mode (Target CPU < 60°C, Max Burst < 70°C, `nice -n 19 ionice -c 3` on all scans). |
@@ -221,4 +221,4 @@ Zoth Bounty is 100% free and open-source with zero paywalls. Optional support:
 
 ## License
 
-Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub (zoth-bounty)](https://github.com/1nc0gn30/zoth-bounty) · [NullAI Platform](https://nullai.tech).
+Released under the [MIT License](LICENSE). Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** · [GitHub (zoth-bounty)](https://github.com/NullAITech/zoth-bounty) · [NullAI Platform](https://nullai.tech).
